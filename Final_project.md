@@ -1,5 +1,5 @@
 # Final Project
-## ความสามมารถของ App
+## ความสามารถของ App
 * Login ด้วย Facebook
 * สร้าง Project
 * แก้ไขชื่อ Project
