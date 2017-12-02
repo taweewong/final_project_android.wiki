@@ -17,7 +17,6 @@
 <img src="https://github.com/taweewong/final_project_android/blob/master/interface/Screenshot_20171130-230217.png" width="300">
 <img src="https://github.com/taweewong/final_project_android/blob/master/interface/Screenshot_20171130-233200.png" width="300">
 <img src="https://github.com/taweewong/final_project_android/blob/master/interface/Screenshot_20171130-233316.png" width="300">
-<img src="https://github.com/taweewong/final_project_android/blob/master/interface/Screenshot_20171130-233323.png" width="300">
 <img src="https://github.com/taweewong/final_project_android/blob/master/interface/Screenshot_20171130-233344.png" width="300">
 <img src="https://github.com/taweewong/final_project_android/blob/master/interface/Screenshot_20171130-233501.png" width="300">
 <img src="https://github.com/taweewong/final_project_android/blob/master/interface/Screenshot_20171130-233507.png" width="300">
