@@ -87,7 +87,7 @@ GET projects/< projecId >.json
     "projectId": "-L-ClGMisCNy8NiADxzQ"
 }
 ```
-## VDO นำเสนอ + review + monket test
+## Video presentation + review + monket test
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/f-MAGM9sCjw/0.jpg)](https://www.youtube.com/watch?v=f-MAGM9sCjw)
 
 ## Link apk
