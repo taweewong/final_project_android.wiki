@@ -88,6 +88,7 @@ GET projects/< projecId >.json
 }
 ```
 ## VDO นำเสนอ + review + monket test
-[Team Task Board Presentation vdo](https://www.youtube.com/watch?v=f-MAGM9sCjw)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/f-MAGM9sCjw/0.jpg)](https://www.youtube.com/watch?v=f-MAGM9sCjw)
+
 ## Link apk
 [Download here!](https://drive.google.com/file/d/1QfAUC4fTYtIIVsBLe-YbcZ0-drzHwkJ_/view?usp=sharing)
